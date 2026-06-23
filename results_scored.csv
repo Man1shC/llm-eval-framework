@@ -1,0 +1,1111 @@
+question,model,answer,latency_seconds,status,word_count,keyword_relevance,llm_judge_score
+What is the capital of France?,groq/llama-3.1-8b-instant,The capital of France is Paris.,0.26,success,6,0.5,10
+What is the capital of France?,groq/llama-3.3-70b-versatile,The capital of France is Paris.,0.22,success,6,0.5,10
+What is the capital of France?,anthropic/claude-haiku-4-5-20251001,The capital of France is Paris.,0.86,success,6,0.5,10
+Who wrote the theory of relativity?,groq/llama-3.1-8b-instant,The theory of relativity was written by Albert Einstein.,0.18,success,9,0.33,9
+Who wrote the theory of relativity?,groq/llama-3.3-70b-versatile,"The theory of relativity was developed by Albert Einstein. He is widely recognized as one of the most influential scientists of the 20th century, and his theory of relativity revolutionized our understanding of space and time.
+
+Einstein's theory of relativity consists of two main components:
+
+1. **Special Relativity (1905)**: This theory challenged the long-held notion of absolute time and space. Einstein introduced the concept of time dilation, length contraction, and relativity of simultaneity, which showed that time and space are relative and dependent on the observer's frame of reference.
+2. **General Relativity (1915)**: This theory expanded on special relativity and introduced the concept of gravity as a curvature of spacetime caused by massive objects. According to general relativity, the curvature of spacetime around a massive object such as the Earth causes objects to fall towards the center of the Earth, which we experience as gravity.
+
+Einstein's theory of relativity has had a profound impact on our understanding of the universe, from the smallest subatomic particles to the vast expanses of cosmic space. It has been extensively tested and confirmed through numerous experiments and observations, and it remains a cornerstone of modern physics.",0.71,success,192,0.33,9
+Who wrote the theory of relativity?,anthropic/claude-haiku-4-5-20251001,"Albert Einstein developed the theory of relativity. He published his theory of special relativity in 1905 and his theory of general relativity in 1915. These theories fundamentally changed our understanding of space, time, gravity, and the nature of the universe.",0.93,success,40,0.33,9
+What is machine learning?,groq/llama-3.1-8b-instant,"Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable computers to learn from data, make decisions, and improve their performance on a specific task without being explicitly programmed. In other words, machine learning allows computers to learn from experience and improve their ability to recognize patterns, classify data, and make predictions.
+
+Machine learning uses a variety of techniques, including:
+
+1. **Supervised learning**: The algorithm is trained on a labeled dataset, where the correct output is already known.
+2. **Unsupervised learning**: The algorithm is trained on an unlabeled dataset, and it must find patterns or structure within the data.
+3. **Reinforcement learning**: The algorithm learns through trial and error, receiving feedback in the form of rewards or penalties.
+
+Machine learning algorithms can be divided into several categories, including:
+
+1. **Predictive modeling**: Algorithms that predict a continuous outcome, such as predicting a person's income.
+2. **Classification**: Algorithms that predict a categorical outcome, such as predicting whether a person has a disease or not.
+3. **Clustering**: Algorithms that group data points into clusters based on their similarities.
+4. **Recommendation systems**: Algorithms that suggest products or services to users based on their behavior.
+
+Machine learning has many applications, including:
+
+1. **Image recognition**: Machines can identify objects, people, and scenes in images.
+2. **Speech recognition**: Machines can recognize spoken words and convert them into text.
+3",0.6,success,232,0.5,8
+What is machine learning?,groq/llama-3.3-70b-versatile,"**Machine Learning Definition**
+
+Machine learning is a subset of artificial intelligence (AI) that involves training algorithms to learn from data and make predictions or decisions without being explicitly programmed. It enables computers to automatically improve their performance on a task by learning from experience, rather than relying on human instruction.
+
+**Key Characteristics:**
+
+1. **Data-Driven**: Machine learning is based on data, which is used to train and test models.
+2. **Algorithmic**: Machine learning involves the use of algorithms, which are sets of instructions that enable computers to learn from data.
+3. **Self-Improving**: Machine learning models can improve their performance over time, as they learn from new data and experiences.
+4. **Autonomous**: Machine learning models can operate independently, without human intervention.
+
+**Types of Machine Learning:**
+
+1. **Supervised Learning**: The model is trained on labeled data, where the correct output is already known.
+2. **Unsupervised Learning**: The model is trained on unlabeled data, and it must find patterns or structure in the data on its own.
+3. **Semi-Supervised Learning**: The model is trained on a combination of labeled and unlabeled data.
+4. **Reinforcement Learning**: The model learns through trial and error, receiving feedback in the form of rewards or penalties.
+
+**Applications:**
+
+1. **Image Recognition**: Machine learning is used in image recognition systems, such as self-driving cars and facial recognition software.
+2. **Natural",1.13,success,219,0.5,8
+What is machine learning?,anthropic/claude-haiku-4-5-20251001,"# Machine Learning
+
+Machine learning is a type of artificial intelligence where computers **learn from data** rather than being explicitly programmed with rules.
+
+## Key Ideas
+
+**Traditional programming:** You write explicit instructions for what to do
+- Input → Code → Output
+
+**Machine learning:** You provide examples and let the computer find patterns
+- Data → Learning Algorithm → Model → Output
+
+## How It Works
+
+1. **Train** the model on data examples
+2. The algorithm identifies patterns
+3. **Use** the model to make predictions on new data
+
+## Common Applications
+
+- **Recommendations** (Netflix, Spotify)
+- **Image recognition** (facial recognition, medical imaging)
+- **Natural language** (chatbots, translation)
+- **Predictions** (stock prices, weather forecasting)
+- **Spam detection** (email filters)
+
+## Types
+
+- **Supervised learning** — learning from labeled examples (""this email is spam"")
+- **Unsupervised learning** — finding patterns in unlabeled data
+- **Reinforcement learning** — learning through trial and error/rewards
+
+Machine learning powers many modern technologies and continues to advance rapidly.",2.87,success,161,0.5,9
+Explain the concept of overfitting in ML.,groq/llama-3.1-8b-instant,"**Overfitting in Machine Learning**
+
+Overfitting is a fundamental concept in machine learning that occurs when a model is too complex and learns the noise in the training data, rather than the underlying patterns. As a result, the model performs well on the training data but poorly on new, unseen data.
+
+**Causes of Overfitting:**
+
+1. **Complex models**: Models with a large number of parameters (e.g., neural networks with many layers or decision trees with many splits) can easily become overfit if the training data is small or noisy.
+2. **High variance**: Models that are sensitive to small changes in the data can overfit if the training data contains noise.
+3. **Limited data**: Inadequate training data can lead to overfitting, as small changes in the data may have a large impact on the model's performance.
+4. **Regularization**: Lack of regularization techniques, such as L1 or L2 regularization, can lead to overfitting by allowing the model to learn the noise in the data.
+
+**Consequences of Overfitting:**
+
+1. **Poor performance on new data**: Overfitting leads to a model that is highly specialized to the training data and performs poorly on new, unseen data.
+2. **Unreliable predictions**: Overfitting can lead to unreliable predictions, making it difficult to trust the model's output.
+
+**Techniques to Prevent Overfitting:**
+
+1. **Regularization**: L1,",0.67,success,213,0.5,7
+Explain the concept of overfitting in ML.,groq/llama-3.3-70b-versatile,"**Overfitting in Machine Learning**
+=====================================
+
+Overfitting is a fundamental concept in machine learning that occurs when a model is too complex and learns the training data too well, capturing noise and random fluctuations rather than the underlying patterns. As a result, the model performs exceptionally well on the training data but poorly on new, unseen data.
+
+**Causes of Overfitting**
+------------------------
+
+1. **Model complexity**: Models with too many parameters or features are more prone to overfitting.
+2. **Insufficient training data**: When the training dataset is small, the model may not have enough information to learn the underlying patterns.
+3. **Noise in the data**: Noisy or erroneous data can cause the model to learn the noise rather than the signal.
+
+**Consequences of Overfitting**
+-----------------------------
+
+1. **Poor generalization**: The model performs poorly on new data, leading to reduced accuracy and reliability.
+2. **Increased variance**: The model's performance varies significantly across different datasets.
+3. **Wasted computational resources**: Overfitting models can require more computational resources and time to train.
+
+**Techniques to Prevent Overfitting**
+--------------------------------------
+
+1. **Regularization**: Add a penalty term to the loss function to discourage large weights and reduce model complexity.
+2. **Dropout**: Randomly drop out neurons during training to prevent over-reliance on individual features.
+3. **Early stopping**: Stop training when the model's performance on the validation set starts to",1.01,success,216,0.5,8
+Explain the concept of overfitting in ML.,anthropic/claude-haiku-4-5-20251001,"# Overfitting in Machine Learning
+
+## What Is Overfitting?
+
+**Overfitting occurs when a model learns the training data *too well*, including its noise and peculiarities, rather than learning the underlying pattern.** This causes the model to perform well on training data but poorly on new, unseen data.
+
+Think of it like memorizing facts for an exam vs. understanding concepts—memorization works for that specific exam but fails on a different one.
+
+## Visual Analogy
+
+```
+Underfitting          Good Fit          Overfitting
+(Undercomplicated)    (Balanced)        (Overcomplicated)
+
+     /                  /‾‾\              /‾\/‾\
+    /                  /    \            / \/\ \
+   /____              /______\          /____\__\
+
+High bias         Low bias          High variance
+Low variance       Low variance       Low bias
+```
+
+## Key Characteristics
+
+| Aspect | Overfitted Model |
+|--------|------------------|
+| **Training error** | Very low ✓ |
+| **Test/validation error** | Very high ✗ |
+| **Generalization** | Poor |
+| **Complexity** | Too high |
+
+## Common Causes
+
+1. **Model too complex** - Too many parameters relative to",4.67,success,156,0.5,7
+What is the difference between supervised and unsupervised learning?,groq/llama-3.1-8b-instant,"Supervised and unsupervised are two main categories in machine learning. The main difference between them lies in the type of data used and the learning process.
+
+**Supervised Learning:**
+
+In supervised learning, the algorithm is trained on labeled data, meaning the data has a specific output or response for a given input. The goal is to learn a mapping between input and output so that the algorithm can make predictions on new, unseen data. The algorithm is trained to map inputs to their corresponding correct outputs. Supervised learning requires a labeled dataset that consists of input and output pairs, such as:
+
+* Input: (Features)
+* Output: (Labels or Target Variable)
+
+Examples of supervised learning include:
+
+* Regression (forecasting continuous output)
+* Classification (predicting categorical output)
+
+**Unsupervised Learning:**
+
+In unsupervised learning, the algorithm is trained on unlabeled data with no predefined output or response. The goal is to identify patterns, structure, or relationships within the data without prior knowledge of the underlying relationships. The algorithm must discover the underlying patterns in the data.
+
+* Input: (Features)
+* Output: (None, discovers patterns in the data)
+
+Examples of unsupervised learning include:
+
+* Clustering (grouping similar data points)
+* Dimensionality reduction (reducing the number of features)
+* Anomaly detection (identifying data points that do not belong to a particular group)
+
+To illustrate the difference, consider the following example:
+
+* Supervised example: ""Predict",0.72,success,227,0.75,7
+What is the difference between supervised and unsupervised learning?,groq/llama-3.3-70b-versatile,"Supervised and unsupervised learning are two fundamental concepts in machine learning, a subset of artificial intelligence.
+
+**Supervised Learning:**
+
+In supervised learning, the machine learning algorithm is trained on labeled data. This means that the data is already categorized or classified, and the algorithm learns to predict the output based on the input data and the corresponding labels. The goal is to learn a mapping between input data and the corresponding output labels, so the algorithm can make predictions on new, unseen data.
+
+Example: Image classification, where the algorithm is trained on a dataset of images labeled as ""dog,"" ""cat,"" or ""car."" The algorithm learns to recognize patterns in the images and predict the correct label for new images.
+
+**Unsupervised Learning:**
+
+In unsupervised learning, the machine learning algorithm is trained on unlabeled data. The algorithm must find patterns, relationships, or structure in the data without any prior knowledge of the expected output. The goal is to discover hidden insights or groupings in the data.
+
+Example: Clustering customers based on their buying behavior, where the algorithm identifies groups of customers with similar purchasing patterns without any prior knowledge of the expected output.
+
+**Key differences:**
+
+1. **Labeled data**: Supervised learning uses labeled data, while unsupervised learning uses unlabeled data.
+2. **Algorithm objective**: Supervised learning aims to predict a specific output, while unsupervised learning aims to discover patterns or structure in the data.
+3. **Training process**:",1.02,success,232,0.75,8
+What is the difference between supervised and unsupervised learning?,anthropic/claude-haiku-4-5-20251001,"# Supervised vs Unsupervised Learning
+
+## Supervised Learning
+- **Labeled data**: Training data includes both inputs and correct answers (labels)
+- **Goal**: Learn to predict outputs for new inputs
+- **Examples**:
+  - Email spam detection (emails labeled as spam/not spam)
+  - House price prediction (houses with known prices)
+  - Medical diagnosis (patient data with confirmed diagnoses)
+
+## Unsupervised Learning
+- **Unlabeled data**: Training data contains only inputs, no labels
+- **Goal**: Find hidden patterns or structure in the data
+- **Examples**:
+  - Customer segmentation (grouping similar customers)
+  - Recommendation systems (finding product patterns)
+  - Gene sequencing (identifying similar genetic patterns)
+
+## Quick Comparison
+
+| Aspect | Supervised | Unsupervised |
+|--------|-----------|-------------|
+| **Data** | Labeled | Unlabeled |
+| **Task** | Prediction/Classification | Exploration/Clustering |
+| **Feedback** | Clear correct answers | No explicit feedback |
+| **Effort** | Requires labeling (expensive) | Less labor-intensive |
+
+## In Practice
+Most real-world projects use **both**: unsupervised learning to explore data first, then supervised learning to build predictive models.",2.87,success,167,0.5,9
+What is a neural network?,groq/llama-3.1-8b-instant,"A neural network is a type of machine learning model inspired by the structure and function of the human brain. It consists of layers of interconnected nodes or ""neurons"" that process and transmit information.
+
+**Key Components:**
+
+1. **Nodes (Neurons):** These are the basic computing units of a neural network. Each node receives one or more inputs, performs a computation on those inputs, and then sends the output to other nodes.
+2. **Connections (Synapses):** These are the links between nodes that allow them to communicate with each other. Each connection has a weight associated with it, which determines the strength of the signal transmitted.
+3. **Layers:** Neural networks typically consist of multiple layers of nodes, each representing a different level of abstraction or feature extraction. Common types of layers include:
+	* **Input Layer:** Receives the input data.
+	* **Hidden Layers:** Perform complex computations on the input data.
+	* **Output Layer:** Produces the final output of the network.
+
+**How Neural Networks Work:**
+
+1. **Input:** The neural network receives input data, which is typically a set of features or attributes.
+2. **Forward Propagation:** The input data is passed through the network, with each node applying a mathematical function to the inputs and sending the output to the next layer.
+3. **Backward Propagation:** Once the output is generated, the network compares it to the desired output (or target). This error is then propagated backwards through",0.61,success,231,0.5,8
+What is a neural network?,groq/llama-3.3-70b-versatile,"**Neural Network Overview**
+==========================
+
+A neural network is a type of machine learning model inspired by the structure and function of the human brain. It is composed of layers of interconnected nodes or ""neurons"" that process and transmit information.
+
+**Key Components**
+-----------------
+
+1. **Artificial Neurons (Nodes)**: These are the basic building blocks of a neural network, responsible for receiving input, performing computations, and sending output to other nodes.
+2. **Connections (Edges)**: These represent the relationships between nodes, allowing them to exchange information and influence each other's behavior.
+3. **Layers**: Neural networks are organized into layers, each with its own set of nodes and connections. Common types of layers include:
+	* **Input Layer**: receives input data
+	* **Hidden Layers**: performs complex computations and transformations
+	* **Output Layer**: generates the final output
+4. **Activation Functions**: These introduce non-linearity to the model, enabling it to learn and represent more complex relationships between inputs and outputs.
+
+**How Neural Networks Work**
+---------------------------
+
+1. **Forward Propagation**: Input data flows through the network, with each node applying its activation function to the weighted sum of its inputs.
+2. **Error Calculation**: The output of the network is compared to the desired output, and an error is calculated.
+3. **Backward Propagation**: The error is propagated backwards through the network, adjusting the weights and biases of each node to minimize the error.
+",1.02,success,222,0.5,9
+What is a neural network?,anthropic/claude-haiku-4-5-20251001,"# Neural Networks
+
+A neural network is a machine learning model inspired by how brains work. It learns patterns from data by adjusting internal parameters through training.
+
+## Basic Structure
+
+A neural network consists of:
+
+- **Neurons (nodes)** - simple processing units that receive inputs and produce outputs
+- **Layers** - organized groups of neurons:
+  - Input layer (receives data)
+  - Hidden layers (process information)
+  - Output layer (produces results)
+- **Weights and biases** - parameters that determine how neurons process information
+- **Activation functions** - introduce non-linearity to enable learning of complex patterns
+
+## How It Works
+
+1. **Forward pass** - data flows through layers, with each neuron computing weighted sums of inputs
+2. **Comparison** - output is compared to expected result
+3. **Backpropagation** - errors are calculated and sent backward through the network
+4. **Updates** - weights and biases are adjusted to reduce errors
+5. **Repeat** - process continues until the network learns the pattern
+
+## Common Applications
+
+- Image recognition
+- Natural language processing
+- Speech recognition
+- Recommendation systems
+- Game playing
+
+Neural networks excel at finding patterns in large amounts of data without being explicitly programmed with rules.",3.58,success,193,0.5,9
+Who was the first person to walk on the moon?,groq/llama-3.1-8b-instant,"Neil Armstrong was the first person to set foot on the moon on July 20, 1969.",0.19,success,16,0.6,10
+Who was the first person to walk on the moon?,groq/llama-3.3-70b-versatile,"The first person to walk on the moon was Neil Armstrong. He stepped out of the lunar module Eagle and onto the moon's surface on July 20, 1969, as part of the Apollo 11 mission. Armstrong famously declared, ""That's one small step for man, one giant leap for mankind,"" as he became the first human to set foot on the moon.",0.52,success,61,0.8,9
+Who was the first person to walk on the moon?,anthropic/claude-haiku-4-5-20251001,"Neil Armstrong was the first person to walk on the moon. He stepped onto the lunar surface on July 20, 1969, during the Apollo 11 mission.",1.03,success,26,0.8,10
+What is the Pythagorean theorem?,groq/llama-3.1-8b-instant,"The Pythagorean theorem is a fundamental concept in geometry that describes the relationship between the lengths of the sides of a right-angled triangle. It states that:
+
+**a² + b² = c²**
+
+where a and b are the lengths of the two sides (the legs) that form the right angle, and c is the length of the hypotenuse (the side opposite the right angle).
+
+In simpler terms, if you square the lengths of the two sides that meet at a right angle, and add those two squared values together, the result will be equal to the square of the length of the hypotenuse.
+
+For example, if you have a right triangle with one leg that's 3 inches long and the other leg that's 4 inches long, you can use the Pythagorean theorem to calculate the length of the hypotenuse:
+
+**3² + 4² = c²**
+**9 + 16 = c²**
+**25 = c²**
+**c = √25**
+**c = 5 inches**
+
+So, the length of the hypotenuse is 5 inches.
+
+The Pythagorean theorem has many applications in mathematics, science, and engineering, and is a fundamental building block for more advanced mathematical concepts, such as trigonometry and calculus.",0.45,success,194,0.5,9
+What is the Pythagorean theorem?,groq/llama-3.3-70b-versatile,"**Pythagorean Theorem:**
+The Pythagorean theorem is a fundamental concept in geometry that describes the relationship between the lengths of the sides of a right-angled triangle. It states that:
+
+**a² + b² = c²**
+
+where:
+
+* **a** and **b** are the lengths of the two sides that form the right angle (legs of the triangle)
+* **c** is the length of the side opposite the right angle (hypotenuse)
+
+This theorem allows you to calculate the length of the hypotenuse (c) if you know the lengths of the other two sides (a and b). Conversely, you can also use it to find the length of one of the legs (a or b) if you know the lengths of the hypotenuse (c) and the other leg.
+
+**Example Use Case:**
+
+Suppose you have a right-angled triangle with one leg of length 3 units and the other leg of length 4 units. To find the length of the hypotenuse, you can plug these values into the Pythagorean theorem:
+
+3² + 4² = c²
+9 + 16 = c²
+25 = c²
+c = √25 = 5 units
+
+Therefore, the length of the hypotenuse is 5 units.
+
+The Pythagorean theorem has numerous applications in various fields, including architecture, engineering, physics, and mathematics. It is a powerful tool for solving problems involving right",0.98,success,216,0.5,9
+What is the Pythagorean theorem?,anthropic/claude-haiku-4-5-20251001,"# The Pythagorean Theorem
+
+The Pythagorean theorem states that in a **right triangle**, the square of the hypotenuse (the longest side opposite the right angle) equals the sum of the squares of the other two sides.
+
+## Formula
+
+**a² + b² = c²**
+
+Where:
+- **a** and **b** are the lengths of the two shorter sides (legs)
+- **c** is the length of the hypotenuse
+
+## Example
+
+If a right triangle has legs of length 3 and 4:
+- 3² + 4² = c²
+- 9 + 16 = c²
+- 25 = c²
+- **c = 5**
+
+## Uses
+
+The theorem is fundamental in geometry and is used for:
+- Finding unknown side lengths in right triangles
+- Calculating distances
+- Construction and engineering
+- Navigation and surveying",2.03,success,129,0.5,10
+Explain what an API is in simple terms.,groq/llama-3.1-8b-instant,"An API, or Application Programming Interface, is like a middleman that helps different computer systems talk to each other.
+
+Imagine you're at a restaurant and you want to order food, but you don't know the chef directly. So, you ask the waiter (the middleman) to take your order, and then the waiter goes to the chef and tells them what you want. The chef then makes your food and gives it to the waiter, who gives it to you.
+
+In this scenario:
+
+- You (the customer) are like an application or a website that wants to get some information or do something.
+- The waiter (API) is the middleman that helps you communicate with the chef (the system that has the information or can do the task).
+- The chef (system) is like a database or a server that has the information or can perform the task you need.
+
+When you ask the waiter (API) for something, they translate your request into a language that the chef (system) understands, and then the chef responds with the information or completes the task. This way, different systems can work together and share information without needing to know how to communicate with each other directly.
+
+APIs make it easy for developers to build applications and websites that can use information from other systems or services, without having to write a lot of code to figure out how to communicate with those systems.",0.63,success,239,0.25,9
+Explain what an API is in simple terms.,groq/llama-3.3-70b-versatile,"**API in Simple Terms**
+
+An API, or Application Programming Interface, is like a messenger between different systems or applications. It allows them to communicate with each other and exchange information in a standardized way.
+
+**How it Works:**
+
+1. **Request**: An application sends a request to an API, asking for specific information or action.
+2. **API Processing**: The API receives the request, processes it, and retrieves the required information from its database or system.
+3. **Response**: The API sends the response back to the application, providing the requested information or confirming the action.
+
+**Analogy**:
+Think of an API like a restaurant. You (the application) order food by telling the waiter (the API) what you want. The waiter takes your order, goes to the kitchen (the system), and brings back the food (the response). You then enjoy your meal (use the information).
+
+**Key Benefits**:
+
+* Allows different systems to communicate with each other seamlessly
+* Provides a standardized way of exchanging information
+* Enables developers to build new applications and services on top of existing ones
+
+In summary, an API is a bridge that facilitates communication and data exchange between different systems, applications, or services, making it possible to build new and innovative solutions.",1.01,success,202,0.5,9
+Explain what an API is in simple terms.,anthropic/claude-haiku-4-5-20251001,"# What's an API?
+
+An **API (Application Programming Interface)** is basically a messenger between different software programs.
+
+## Simple analogy
+
+Think of it like a restaurant:
+- You're the customer (one program)
+- The waiter is the API
+- The kitchen is another program
+
+You don't go into the kitchen yourself—you tell the waiter what you want, and they communicate your order to the kitchen and bring back your food.
+
+## What it does
+
+An API lets programs:
+- **Request** information or actions from each other
+- **Share** data without directly connecting
+- **Work together** seamlessly
+
+## Real-world example
+
+When you check the weather on your phone:
+- Your weather app sends a request through an API
+- The API asks a weather service's computers for the data
+- The service sends back the information
+- Your app displays it to you
+
+## Key point
+
+APIs are the ""rules"" for how programs talk to each other—they define what requests you can make and what you'll get back.",3.08,success,167,0.5,9
+What is the difference between RAM and ROM?,groq/llama-3.1-8b-instant,"RAM (Random Access Memory) and ROM (Read-Only Memory) are two fundamental types of computer memory.
+
+**RAM (Random Access Memory):**
+
+RAM is a type of temporary storage that stores data and applications while a computer is running. It allows for quick access and modification of data. RAM is:
+
+1. **Volatile**: Data stored in RAM is lost when the computer is turned off.
+2. **Temporary**: RAM is meant for temporary storage of data and applications.
+3. **Dynamic**: RAM can be written to and read from.
+4. **Faster access**: RAM provides faster access to data, typically in milliseconds.
+
+**ROM (Read-Only Memory):**
+
+ROM is a type of non-volatile memory that stores data in a way that prevents modification. ROM is:
+
+1. **Non-volatile**: Data stored in ROM is retained even when the computer is turned off.
+2. **Permanent**: ROM stores permanent data, such as firmware or BIOS.
+3. **Static**: ROM can only be written to during manufacturing, not during normal computer operation.
+4. **Slower access**: ROM provides slower access to data, typically in seconds or minutes.
+
+Key differences between RAM and ROM:
+
+1. **Volatility**: RAM is volatile, while ROM is non-volatile.
+2. **Purpose**: RAM is used for temporary storage, while ROM is used for permanent data storage.
+3. **Modification**: RAM can be written to and modified, while ROM cannot be modified.
+",1.03,success,216,0.67,8
+What is the difference between RAM and ROM?,groq/llama-3.3-70b-versatile,"**RAM (Random Access Memory) vs ROM (Read-Only Memory)**
+
+RAM and ROM are two types of computer memory that serve different purposes.
+
+**Key differences:**
+
+1. **Purpose:**
+	* RAM: Temporary storage of data and applications that the computer is currently using.
+	* ROM: Permanent storage of firmware and essential data that the computer needs to function.
+2. **Data retention:**
+	* RAM: Volatile, meaning data is lost when the computer is powered off.
+	* ROM: Non-volatile, meaning data is retained even when the computer is powered off.
+3. **Write capability:**
+	* RAM: Can be written to and read from multiple times.
+	* ROM: Can only be read from, and writing to it is difficult or impossible.
+4. **Speed:**
+	* RAM: Faster access times compared to ROM.
+	* ROM: Slower access times compared to RAM.
+5. **Content:**
+	* RAM: Stores data, applications, and operating system files.
+	* ROM: Stores firmware, bootloaders, and essential system software.
+
+**In summary:**
+
+* RAM provides fast, temporary storage for data and applications, while ROM provides permanent storage for essential firmware and system software.
+* RAM is volatile, while ROM is non-volatile.
+* RAM can be written to and read from multiple times, while ROM is primarily read-only.",1.02,success,198,0.67,9
+What is the difference between RAM and ROM?,anthropic/claude-haiku-4-5-20251001,"# RAM vs ROM
+
+| Feature | RAM | ROM |
+|---------|-----|-----|
+| **Full Name** | Random Access Memory | Read-Only Memory |
+| **Purpose** | Temporary storage for active programs and data | Permanent storage of system instructions |
+| **Speed** | Very fast | Slower than RAM |
+| **Volatility** | Volatile (loses data when powered off) | Non-volatile (retains data permanently) |
+| **Write Access** | Read and write | Read-only (mostly) |
+| **Size** | Smaller (GB range) | Smaller (MB range) |
+| **Cost** | More expensive per GB | Less expensive |
+| **Example Use** | Running applications, multitasking | BIOS, firmware, boot instructions |
+
+## Key Takeaway
+- **RAM** = fast, temporary workspace for your computer
+- **ROM** = permanent storage for essential system files that the computer needs to start up
+
+Think of it like a desk: RAM is your active workspace where you work on papers, while ROM is your filing cabinet where important documents are permanently stored.",3.07,success,167,0.33,9
+What causes a rainbow?,groq/llama-3.1-8b-instant,"A rainbow is a beautiful natural phenomenon that occurs when sunlight passes through water droplets in the air. The science behind a rainbow is based on the concept of refraction, dispersion, and internal reflection of light.
+
+Here's a step-by-step explanation:
+
+1. **Sunlight**: A rainbow needs sunshine to occur. The sun should be behind the observer, with the light entering the Earth's atmosphere at an angle of more than 42 degrees.
+2. **Water droplets**: When the sun's rays encounter water droplets in the air, such as after a rain shower, mist, or near a waterfall, the light passes through the droplets.
+3. **Refraction**: As sunlight enters the water droplet, it slows down and bends, or refracts. This is because light travels at different speeds in air and water.
+4. **Dispersion**: When the refracted light passes through the water droplet, it is split into its individual colors, a process known as dispersion. This is because each color of light has a slightly different wavelength and is refracted at a slightly different angle.
+5. **Internal reflection**: The dispersed light hits the back of the water droplet and is reflected back to the front. This internal reflection is what creates the circular shape of a rainbow.
+6. **Angle of refraction**: The light is refracted at a specific angle as it exits the water droplet, which depends on the angle of the sunlight and the position of the water dro",0.61,success,235,0.0,8
+What causes a rainbow?,groq/llama-3.3-70b-versatile,"Rainbows are beautiful natural phenomenons that occur when sunlight passes through water droplets in the air. The process that creates a rainbow is called refraction, and it involves the bending of light as it passes from one medium to another.
+
+Here's a step-by-step explanation of how a rainbow is formed:
+
+1. **Sunlight enters the atmosphere**: The sun emits a vast array of wavelengths of light, which we perceive as different colors.
+2. **Water droplets are present in the air**: Rainbows typically appear after a rain shower, near a waterfall, or in the mist of a fountain. In these situations, tiny water droplets are suspended in the air.
+3. **Sunlight hits a water droplet**: When sunlight encounters a water droplet, it is refracted, or bent, as it passes from the air into the droplet.
+4. **Light is split into its color components**: As the light is refracted, it is split into its individual color components, a process known as dispersion. This is because each color has a slightly different wavelength and is refracted at a slightly different angle.
+5. **Light is reflected inside the droplet**: The refracted light is then reflected off the back of the water droplet and passes through the droplet again on its way out.
+6. **Light is refracted again as it exits the droplet**: As the light exits the water droplet, it is refracted again and spread out into its individual color",0.92,success,235,0.0,8
+What causes a rainbow?,anthropic/claude-haiku-4-5-20251001,"# What Causes a Rainbow
+
+A rainbow forms through the interaction of sunlight and water droplets in the air:
+
+1. **Sunlight enters water droplets** - Light from behind you passes into raindrops ahead of you.
+
+2. **Light refracts (bends)** - As light enters each droplet, it slows down and bends, splitting into different colors because each wavelength bends at a slightly different angle.
+
+3. **Light reflects** - The light bounces off the back of the droplet like a mirror.
+
+4. **Light refracts again** - As light exits the droplet, it bends again, spreading the colors further apart.
+
+5. **You see the rainbow** - The separated colors reach your eye at different angles, creating the arc of distinct colors: red, orange, yellow, green, blue, indigo, and violet (ROYGBIV).
+
+## Key Requirements
+
+You need three things for a rainbow:
+- **Sunlight** (behind you)
+- **Water droplets** (rain, mist, or spray ahead of you)
+- **The right angle** (sunlight at roughly 42° from the direction you're looking)
+
+This is why rainbows typically appear in the late afternoon when rain and sun occur together at the right angle.",3.28,success,184,0.5,9
+What is DNA?,groq/llama-3.1-8b-instant,"DNA, or deoxyribonucleic acid, is a long, complex molecule that contains the genetic instructions used in the development and function of all living organisms. It's often referred to as the ""building blocks of life.""
+
+DNA is a double-stranded helix made up of nucleotides, which are the basic units of DNA. Each nucleotide is composed of three components:
+
+1. **Sugar molecule** (deoxyribose): This is the backbone of the DNA molecule.
+2. **Phosphate group**: This is what links the sugar molecules together.
+3. **Nitrogenous base**: There are four possible nitrogenous bases: adenine (A), guanine (G), cytosine (C), and thymine (T). These bases pair with each other in a specific pattern to form the rungs of the DNA ladder.
+
+The sequence of these nitrogenous bases determines the genetic instructions encoded in the DNA molecule. The sequence is read as a code, with each three-base combination called a codon, which specifies one of the 20 amino acids that make up proteins.
+
+DNA serves several crucial functions:
+
+* **Genetic inheritance**: It carries genetic information from one generation to the next.
+* **Cellular function**: It contains the instructions for the development, growth, and maintenance of cells.
+* **Genetic variation**: It provides the raw material for evolution and adaptation.
+
+The discovery of DNA's structure and function by James Watson, Francis Crick, and",0.71,success,215,0.0,8
+What is DNA?,groq/llama-3.3-70b-versatile,"**DNA (Deoxyribonucleic Acid)** is a molecule that contains the genetic instructions used in the development and function of all living organisms. It is often referred to as the ""building blocks of life"" or the ""genetic blueprint.""
+
+**Key Characteristics of DNA:**
+
+1. **Double Helix Structure**: DNA is a long, double-stranded helix made up of nucleotides, with sugar and phosphate molecules forming the backbone of the structure.
+2. **Genetic Code**: DNA contains a set of instructions, or genetic code, that determines the characteristics of an organism, such as eye color, hair color, and height.
+3. **Nucleotides**: DNA is composed of four nucleotide bases:
+	* Adenine (A)
+	* Guanine (G)
+	* Cytosine (C)
+	* Thymine (T)
+4. **Base Pairing**: The nucleotide bases pair up in a specific manner:
+	* Adenine (A) pairs with Thymine (T)
+	* Guanine (G) pairs with Cytosine (C)
+
+**Functions of DNA:**
+
+1. **Storage of Genetic Information**: DNA stores the genetic instructions for the development and function of an organism.
+2. **Transmission of Genetic Information**: DNA is passed from one generation to the next, allowing for the continuation of species.
+3. **Regulation of Gene Expression**: DNA helps regulate which genes are turned on",0.95,success,193,0.0,8
+What is DNA?,anthropic/claude-haiku-4-5-20251001,"# DNA (Deoxyribonucleic Acid)
+
+DNA is the molecule that carries genetic instructions for life. Here are the key points:
+
+## Structure
+- A **double helix** (twisted ladder shape)
+- Made of two strands that spiral around each other
+- Composed of building blocks called **nucleotides**
+
+## Components
+Each nucleotide contains:
+- A sugar (deoxyribose)
+- A phosphate group
+- A nitrogenous base (A, T, G, or C)
+
+## How It Works
+- **Base pairing**: Adenine (A) pairs with Thymine (T), and Guanine (G) pairs with Cytosine (C)
+- This pairing allows DNA to replicate and store information accurately
+- The sequence of bases acts like a code that contains instructions
+
+## Function
+- Stores **genetic information** passed from parents to offspring
+- Instructs cells on how to build **proteins**
+- Controls most biological processes in living organisms
+
+## Found In
+- The nucleus of cells (in humans and most organisms)
+- Also in mitochondria and chloroplasts
+- All living things use DNA (except some viruses)
+
+Think of DNA as an instruction manual written in a chemical code that tells your cells how to develop and function.",3.25,success,186,0.0,9
+Explain gradient descent in simple terms.,groq/llama-3.1-8b-instant,"**Gradient Descent in Simple Terms**
+
+Gradient Descent is an optimization algorithm used in machine learning to find the best parameters for a model. Here's a simplified explanation:
+
+**Imagine You're Climbing a Mountain**
+
+Think of the model's parameters as a hiker trying to reach the top of a mountain. The goal is to find the lowest point (the best set of parameters) that minimizes the error between predictions made by the model and the actual values.
+
+**The Mountain's Slope**
+
+The error is represented by the landscape's slope. Steeper slopes indicate larger errors, while gentler slopes indicate smaller errors.
+
+**The Hiker's Progress**
+
+At each step, the hiker (gradient descent algorithm) takes a small step down the slope based on the direction and size of the slope at their current position. This is calculated by taking the gradient of the error function at the current position.
+
+**Key Steps:**
+
+1. **Start at the bottom**: The hiker begins at an initial random position on the mountain.
+2. **Measure the slope**: The algorithm calculates the gradient (slope) of the error function at the current position.
+3. **Take a small step**: The hiker moves down the slope in the direction of the negative gradient (opposite direction of the steepest slope).
+4. **Repeat**: Steps 2-3 are repeated until the hiker reaches the lowest point on the mountain (convergence).
+
+**Example Use Case:**
+
+Linear Regression is",0.67,success,226,0.6,7
+Explain gradient descent in simple terms.,groq/llama-3.3-70b-versatile,"**Gradient Descent: A Simple Explanation**
+
+Gradient descent is an optimization algorithm used in machine learning to minimize the error of a model. Here's how it works in simple terms:
+
+### The Goal
+Imagine you're trying to find the lowest point in a valley. The valley represents the error of your model, and you want to find the point where the error is the smallest.
+
+### The Process
+1. **Start with a guess**: You begin at a random point in the valley (your initial model parameters).
+2. **Look around**: You calculate the slope of the valley at your current point (the gradient). This tells you the direction of the steepest increase in error.
+3. **Move in the opposite direction**: You take a step in the direction opposite to the slope (the negative gradient). This should lead you downhill, towards a lower error.
+4. **Repeat**: You repeat steps 2-3, adjusting your position in the valley until you reach the lowest point (the optimal model parameters).
+
+### Key Concepts
+
+* **Learning rate**: The size of the step you take in each iteration. A high learning rate can lead to overshooting, while a low learning rate can lead to slow convergence.
+* **Convergence**: The point at which the model's error stops improving, and the gradient descent algorithm has found the optimal solution.
+
+### Example
+Suppose you're training a model to predict house prices based on features like number of bedrooms and square footage. Gradient descent",1.41,success,241,0.6,7
+Explain gradient descent in simple terms.,anthropic/claude-haiku-4-5-20251001,"# Gradient Descent in Simple Terms
+
+Imagine you're hiking down a foggy mountain and want to reach the bottom as quickly as possible. You can't see far ahead, so you:
+
+1. **Look around** to find which direction slopes downward most steeply
+2. **Take a step** in that direction
+3. **Repeat** until you can't go down anymore
+
+That's gradient descent.
+
+## The Key Idea
+
+- **Gradient** = the slope (how steep is it, and which way?)
+- **Descent** = going downward
+- **Together** = follow the steepest downward direction, one step at a time
+
+## In Machine Learning
+
+Gradient descent helps train AI models by:
+
+1. Starting with random guesses for how the model should work
+2. Measuring how wrong those guesses are (the ""error"")
+3. Adjusting the guesses slightly in the direction that reduces error most
+4. Repeating until the error is very small
+
+## A Simple Example
+
+If you're trying to predict house prices and your predictions are off:
+- Calculate how wrong you are
+- Adjust your formula slightly to be less wrong
+- Do it again and again until predictions are accurate
+
+## The Challenge
+
+The trick is taking steps that are the **right size**—too big and you might overshoot, too small and it takes forever",3.62,success,209,0.6,9
+What is the difference between AI and machine learning?,groq/llama-3.1-8b-instant,"Artificial intelligence (AI) and machine learning (ML) are two related but distinct concepts in the field of computer science.
+
+**Artificial Intelligence (AI)**
+
+Artificial intelligence refers to the broader field of research and engineering that aims to create intelligent machines capable of performing tasks that would typically require human intelligence. AI systems can think, act, and learn like humans to achieve a specific goal. AI can be divided into narrow or weak AI, which is designed to perform a specific task, and general or strong AI, which would possess human-like intelligence and be able to reason and learn like a human.
+
+AI encompasses various techniques, including machine learning, natural language processing, computer vision, and robotic process automation.
+
+**Machine Learning (ML)**
+
+Machine learning is a subset of AI that involves training algorithms to learn from data and improve their performance over time. ML enables systems to learn from experience without being explicitly programmed for each task.
+
+In ML, algorithms are designed to learn patterns and relationships in data, allowing them to make predictions or take decisions based on that data. ML models can become more accurate and efficient as they encounter more data, making it a key aspect of AI systems.
+
+**Key differences:**
+
+1.  **Scope:** AI is a broader field that encompasses various techniques, while ML is a specific subset of AI that focuses on training algorithms to learn from data.
+2.  **Goal:** AI aims to create intelligent machines, whereas ML focuses on enabling systems to learn from data and improve",0.65,success,249,0.75,8
+What is the difference between AI and machine learning?,groq/llama-3.3-70b-versatile,"Artificial Intelligence (AI) and Machine Learning (ML) are often used interchangeably, but they are not exactly the same thing. The key difference lies in their scope and objectives.
+
+**Artificial Intelligence (AI):**
+AI refers to the broader field of research and development that aims to create machines that can perform tasks that typically require human intelligence, such as:
+
+1. Reasoning and problem-solving
+2. Learning and adaptation
+3. Perception and understanding of language and vision
+4. Manipulation and control of objects
+
+AI encompasses a wide range of techniques, including ML, but also includes other areas like rule-based systems, expert systems, and symbolic reasoning.
+
+**Machine Learning (ML):**
+ML is a subset of AI that focuses specifically on the development of algorithms and statistical models that enable machines to learn from data, without being explicitly programmed. The primary goal of ML is to enable machines to:
+
+1. Learn from experience (data)
+2. Improve their performance on a task
+3. Make predictions or decisions based on that learning
+
+ML involves training models on data, so they can make accurate predictions, classify objects, or generate insights. Common ML techniques include supervised learning, unsupervised learning, and reinforcement learning.
+
+**Key differences:**
+
+1. **Scope:** AI is a broader field that encompasses ML, while ML is a specific subset of AI.
+2. **Objective:** AI aims to create intelligent machines that can perform a wide range of tasks, while ML focuses on developing",1.1,success,232,0.75,8
+What is the difference between AI and machine learning?,anthropic/claude-haiku-4-5-20251001,"# AI vs Machine Learning
+
+## AI (Artificial Intelligence)
+The broader field of creating machines that can perform tasks requiring human-like intelligence. This includes:
+- Problem-solving
+- Decision-making
+- Understanding language
+- Recognizing patterns
+- Planning and reasoning
+
+**Scope:** Very wide — encompasses many different approaches
+
+## Machine Learning
+A specific subset of AI where systems learn from data and improve through experience, rather than being explicitly programmed for every scenario.
+
+**Scope:** Narrower — focuses on learning from data
+
+## Key Difference
+
+Think of it like this:
+- **AI** = the whole umbrella of intelligent machines
+- **Machine Learning** = one of several tools under that umbrella
+
+## Simple Example
+- **AI approach:** A chess program with hand-coded rules about good moves
+- **ML approach:** A chess program that learns winning strategies by analyzing thousands of games
+
+## Other AI Methods (Beyond ML)
+- Rule-based systems
+- Expert systems
+- Symbolic reasoning
+- Robotics
+
+**Bottom line:** All machine learning is AI, but not all AI is machine learning.",3.04,success,168,0.75,9
+What is a large language model?,groq/llama-3.1-8b-instant,"A large language model (LLM) is a type of artificial intelligence (AI) designed to process and generate human-like language. It's a computer program that uses machine learning algorithms to analyze and understand large amounts of text data, enabling it to generate coherent and contextually relevant responses.
+
+The key characteristics of large language models are:
+
+1. **Large vocabulary**: LLMs are trained on massive amounts of text data, which allows them to learn and recognize a vast range of words, phrases, and language patterns.
+2. **Deep learning architecture**: LLMs are based on neural networks with multiple layers, which enables them to capture complex relationships between words and ideas.
+3. **Self-supervised learning**: LLMs learn by predicting the next word in a sequence, given the context of the previous words. This process helps them develop a deep understanding of language.
+4. **Contextual understanding**: LLMs can understand the nuances of language, including word meanings, relationships, and subtleties of context.
+
+Large language models are used for a variety of applications, such as:
+
+1. **Language translation**: LLMs can translate text from one language to another with high accuracy.
+2. **Text summarization**: LLMs can summarize long pieces of text into concise, meaningful summaries.
+3. **Chatbots and conversational AI**: LLMs can be used to create conversational AI systems that can engage in natural-sounding conversations with humans.
+4. **Content generation**:",0.65,success,220,0.67,8
+What is a large language model?,groq/llama-3.3-70b-versatile,"A large language model is a type of artificial intelligence (AI) designed to process and understand human language. It's a computer program that uses complex algorithms and statistical models to learn patterns and relationships in language, allowing it to generate text, answer questions, and even converse with humans.
+
+Large language models are typically trained on vast amounts of text data, such as books, articles, and websites. This training data can be in the hundreds of billions of words, which allows the model to learn the nuances of language, including grammar, syntax, and semantics.
+
+Some key characteristics of large language models include:
+
+1. **Scalability**: Large language models can handle massive amounts of text data, making them suitable for tasks like language translation, text summarization, and text generation.
+2. **Complexity**: These models use sophisticated algorithms and architectures, such as transformer models, recurrent neural networks (RNNs), and long short-term memory (LSTM) networks.
+3. **Learning**: Large language models are trained using machine learning techniques, such as supervised learning, unsupervised learning, and reinforcement learning.
+4. **Knowledge representation**: They can capture a wide range of linguistic phenomena, including word meanings, context, and relationships between words and concepts.
+
+Applications of large language models include:
+
+1. **Virtual assistants**: Large language models power virtual assistants like Siri, Alexa, and Google Assistant, allowing them to understand voice commands and respond accordingly.
+2. **Language translation**: These models can translate text from",1.0,success,230,0.67,8
+What is a large language model?,anthropic/claude-haiku-4-5-20251001,"# Large Language Model (LLM)
+
+A large language model is an AI system trained on vast amounts of text data to predict and generate human language. Here are the key characteristics:
+
+## How it works
+- **Training**: Learns patterns from billions of words across books, websites, articles, and other text
+- **Prediction**: Generates text by predicting the most likely next word, then the next, building responses one piece at a time
+- **Scale**: Uses hundreds of billions to trillions of parameters (adjustable weights) that enable sophisticated understanding
+
+## Key abilities
+- Answering questions
+- Summarizing text
+- Writing and editing
+- Translating languages
+- Explaining concepts
+- Code generation
+- Creative writing
+
+## Important limitations
+- Can make factual errors or ""hallucinate"" false information
+- Reflect biases present in training data
+- Don't truly understand; they pattern-match at scale
+- Have a knowledge cutoff date (no real-time information)
+- Can be confidently wrong
+
+## Examples
+GPT-4, Claude (me), Gemini, Llama, and others fall into this category.
+
+Think of an LLM as an extremely sophisticated autocomplete system that's learned deep patterns about language, but isn't conscious or truly reasoning.",4.63,success,188,0.67,9
+What is the speed of light?,groq/llama-3.1-8b-instant,"The speed of light in a vacuum is approximately 299,792,458 meters per second (m/s) or about 186,282 miles per second. It is denoted by the letter 'c' in physics and mathematics.",0.19,success,31,0.5,10
+What is the speed of light?,groq/llama-3.3-70b-versatile,"The speed of light in a vacuum is approximately **299,792,458 meters per second** (m/s) or about **186,282 miles per second**. This is a fundamental constant in physics, denoted by the letter ""c"" and is a cornerstone of the theory of special relativity.",0.53,success,42,0.5,10
+What is the speed of light?,anthropic/claude-haiku-4-5-20251001,"The speed of light in a vacuum is approximately **299,792 kilometers per second** (km/s), or about **186,282 miles per second** (mi/s).
+
+This is often rounded to **3 × 10⁸ m/s** for calculations.
+
+The speed of light is denoted by the letter **c** and is a fundamental constant in physics. Light travels slower in other media (like water or glass) than it does in a vacuum.",1.34,success,65,0.5,9
+Who invented the telephone?,groq/llama-3.1-8b-instant,"The invention of the telephone is often credited to Alexander Graham Bell, a Scottish-born inventor and scientist. However, there is some controversy and debate about the true inventor of the telephone due to several other individuals working on similar devices around the same time.
+
+Alexander Graham Bell is often credited with patenting the first practical telephone in 1876. He filed a patent for a ""telephone"" on March 7, 1876, and was issued U.S. Patent 174,465 on March 7, 1876. However, other inventors, such as Elisha Gray, Antonio Meucci, and Philipp Reis, had also been working on similar devices and had made significant contributions to the development of the telephone.
+
+Elisha Gray, an American inventor, had developed a device called the ""telegraph receiver"" in 1876, which used a diaphragm and a thin membrane to transmit sound over wires. Gray filed a caveat for a telephone invention at the U.S. Patent Office on February 14, 1876, just hours after Bell.
+
+Antonio Meucci, an Italian inventor, is credited by some with developing the first telephone in the 1840s. Meucci's device used a series of electrical wires to transmit sound, but it was not a practical telephone.
+
+Philipp Reis, a German inventor, developed a device called the ""Reis telephone"" in the 1860s. Reis's device used a copper receiver and a di",0.71,success,217,0.0,7
+Who invented the telephone?,groq/llama-3.3-70b-versatile,"The invention of the telephone is credited to Alexander Graham Bell, a Scottish-born inventor and scientist. He patented the first practical telephone on March 7, 1876. However, there is some controversy over whether Bell was the sole inventor of the telephone, as other inventors, such as Elisha Gray and Antonio Meucci, were also working on similar devices around the same time.
+
+Alexander Graham Bell is often credited with developing the first telephone that could transmit the human voice over wires, and his design became the basis for modern telephones. He also established the Bell Telephone Company, which later became AT&T, and played a significant role in the development of the telephone industry.
+
+It's worth noting that the development of the telephone was a gradual process that involved the contributions of many inventors and researchers over several decades. While Bell is often credited with the invention of the telephone, it's clear that the development of this technology was a collaborative effort that involved many individuals and groups.",0.74,success,166,0.0,9
+Who invented the telephone?,anthropic/claude-haiku-4-5-20251001,"Alexander Graham Bell is widely credited with inventing the telephone. He patented the device in 1876, and his telephone patent became one of the most valuable patents ever issued.
+
+However, it's worth noting that other inventors contributed to the technology's development, including Antonio Meucci and Elisha Gray, who were also working on similar devices around the same time.",2.39,success,58,0.0,9
+What is the difference between precision and recall?,groq/llama-3.1-8b-instant,"Precision and recall are two important metrics used to evaluate the performance of a classification model or a detection algorithm. They are often used in machine learning, data science, and artificial intelligence applications.
+
+**Precision**:
+Precision measures the proportion of true positive predictions (correctly identified items) relative to the total number of positive predictions (both correct and incorrect). In other words, it measures the accuracy of a model when it predicts a positive result.
+
+Formula: Precision = TP / (TP + FP)
+
+- TP: True Positives (correctly identified items)
+- FP: False Positives (incorrectly identified items)
+
+**Recall**:
+Recall measures the proportion of true positive predictions (correctly identified items) relative to the total number of actual positive instances in the dataset. In other words, it measures the ability of a model to identify all the positive instances in the dataset.
+
+Formula: Recall = TP / (TP + FN)
+
+- TP: True Positives (correctly identified items)
+- FN: False Negatives (missed items)
+
+To illustrate the difference:
+
+Suppose you're building a spam filter, and you have a dataset with the following true labels:
+
+- Actual positive (spam): 100 items
+- Actual negative (not spam): 900 items
+
+Your model predicts the following labels:
+
+- Predicted positive (spam): 120 items (TP: 90, FP: 30)
+- Predicted negative (not spam): 880 items
+
+In this scenario:
+
+",0.65,success,218,0.67,9
+What is the difference between precision and recall?,groq/llama-3.3-70b-versatile,"Precision and recall are two fundamental metrics used to evaluate the performance of classification models in machine learning. They are often used together to get a comprehensive understanding of a model's performance.
+
+**Precision**:
+Precision is the ratio of true positives (correctly predicted instances) to the sum of true positives and false positives (incorrectly predicted instances). It measures the accuracy of the model's positive predictions. In other words, it measures how precise the model is when it predicts a positive outcome.
+
+Precision = True Positives (TP) / (True Positives (TP) + False Positives (FP))
+
+**Recall**:
+Recall is the ratio of true positives to the sum of true positives and false negatives (missed instances). It measures the model's ability to detect all instances of a particular class. In other words, it measures how well the model recalls all the positive instances.
+
+Recall = True Positives (TP) / (True Positives (TP) + False Negatives (FN))
+
+To illustrate the difference, consider a spam detection model:
+
+* **Precision**: If the model predicts 100 emails as spam and 90 of them are actually spam, the precision is 90% (90/100). This means that 90% of the emails predicted as spam are indeed spam.
+* **Recall**: If there are 100 spam emails in the dataset and the model detects 90 of them, the recall is 90% (90/100). This means that the",1.06,success,223,0.67,9
+What is the difference between precision and recall?,anthropic/claude-haiku-4-5-20251001,"# Precision vs. Recall
+
+These are two fundamental metrics for evaluating classification models, especially for imbalanced datasets:
+
+## **Precision**
+- **Definition**: Of all the positive predictions your model made, how many were actually correct?
+- **Formula**: TP / (TP + FP)
+- **Focus**: Minimizes false positives
+- **Use when**: False positives are costly (e.g., spam detection, disease diagnosis)
+- **Example**: If your model predicts 100 emails as spam, and 90 are actually spam → precision = 90%
+
+## **Recall**
+- **Definition**: Of all the actual positive cases, how many did your model correctly identify?
+- **Formula**: TP / (TP + FN)
+- **Focus**: Minimizes false negatives
+- **Use when**: False negatives are costly (e.g., cancer detection, fraud detection)
+- **Example**: If there are 100 actual spam emails and your model catches 90 → recall = 90%
+
+## **Quick Comparison**
+
+| Metric | Asks | Errors to Minimize |
+|--------|------|-------------------|
+| **Precision** | ""Are my positive predictions correct?"" | False positives |
+| **Recall** | ""Did I find all the positives?"" | False negatives |",2.82,success,174,0.33,9
+What is transfer learning?,groq/llama-3.1-8b-instant,"Transfer learning is a machine learning technique that involves training a model on one task or dataset, and then using that knowledge to improve its performance on a different but related task or dataset. This is in contrast to training a model from scratch, where we train the model on the target task or dataset only.
+
+The idea behind transfer learning is that a model trained on a large and diverse dataset (like ImageNet) can learn to recognize general patterns and features that are useful for a wide range of tasks. When we fine-tune the model on a smaller dataset, it can quickly adapt to the specific patterns and features of the new task, rather than having to start from scratch.
+
+Transfer learning is particularly useful when:
+
+1. **Data is limited**: When we have a small dataset, transfer learning can help us get better results with less data.
+2. **Related tasks**: When we have a new task that is related to a task we've already seen, transfer learning can help us leverage our existing knowledge.
+3. **Large datasets are available**: When we have a large and diverse dataset available (like ImageNet), we can pre-train a model on that dataset and then fine-tune it on our target task.
+
+Some examples of transfer learning include:
+
+1. **Training a convolutional neural network (CNN) on images** and then fine-tuning it on a different image classification task.
+2. **Using a pre-trained language model** to classify text or generate text.
+3. **Fine-t",0.91,success,246,0.5,8
+What is transfer learning?,groq/llama-3.3-70b-versatile,"**Transfer Learning Overview**
+================================
+
+Transfer learning is a machine learning technique where a model trained on one problem is re-purposed or fine-tuned for another related problem. This approach enables the model to leverage knowledge and features learned from the initial problem to improve performance on the new problem.
+
+**Key Benefits**
+---------------
+
+1. **Reduced Training Time**: Transfer learning saves time and computational resources by avoiding the need to train a model from scratch.
+2. **Improved Performance**: By leveraging pre-trained models, transfer learning can improve the accuracy and robustness of models, especially when dealing with limited data.
+3. **Domain Adaptation**: Transfer learning allows models to adapt to new domains or tasks, enabling them to generalize better to unseen data.
+
+**How Transfer Learning Works**
+------------------------------
+
+1. **Pre-training**: A model is trained on a large dataset for a specific task, such as image classification or natural language processing.
+2. **Fine-tuning**: The pre-trained model is fine-tuned on a smaller dataset for a related task, adjusting the model's weights and parameters to fit the new task.
+3. **Feature Extraction**: The pre-trained model is used as a feature extractor, where the output of the model is used as input for a new task.
+
+**Common Applications**
+----------------------
+
+1. **Computer Vision**: Transfer learning is widely used in computer vision tasks, such as object detection, segmentation, and image classification.
+2. **Natural Language Processing**: Transfer learning is used in N",1.11,success,229,0.5,8
+What is transfer learning?,anthropic/claude-haiku-4-5-20251001,"# Transfer Learning
+
+Transfer learning is a machine learning technique where a model trained on one task is adapted and reused for a different but related task. Rather than training from scratch, you leverage knowledge gained from previous learning.
+
+## Key Concept
+
+**""Use what you've already learned to solve new problems faster and better.""**
+
+## How It Works
+
+1. **Source Task**: Train a model on a large dataset (e.g., ImageNet for image classification)
+2. **Transfer**: Take the trained model and adapt it to a target task (e.g., identifying medical images)
+3. **Fine-tuning**: Retrain some or all layers with your new, smaller dataset
+
+## Common Approaches
+
+| Approach | Description |
+|----------|-------------|
+| **Feature Extraction** | Freeze early layers, only train final layers |
+| **Fine-tuning** | Retrain some layers with low learning rates |
+| **Domain Adaptation** | Adjust for different data distributions |
+
+## Example
+
+Training a model on 1M general images, then using it to classify cats with only 1,000 cat photos—much faster and more accurate than training from scratch.
+
+## Benefits
+
+✅ Reduces training time  
+✅ Requires less data  
+✅ Improves performance on small datasets  
+✅ Leverages large pre-trained models",3.52,success,193,0.5,9
+Explain what a REST API is.,groq/llama-3.1-8b-instant,"**What is a REST API?**
+
+A REST (Representational State of Resource) API is an architectural style for designing networked applications. It is based on the idea of resources, which are identified by URIs (Uniform Resource Identifiers), and can be manipulated using a fixed set of operations.
+
+**Key Principles of REST API:**
+
+1. **Resource-Based:** REST APIs are focused on resources, which can be anything like users, products, orders, etc. Each resource is identified by a unique URI.
+2. **Client-Server Architecture:** Client and server are separate, and communication between them is done using HTTP requests.
+3. **Stateless:** The server does not maintain any information about the client state.
+4. **Cacheable:** Responses from the server can be cached by the client to reduce the number of requests.
+5. **Uniform Interface:** All interactions between client and server are done using a uniform interface, typically HTTP methods like GET, POST, PUT, DELETE, etc.
+
+**Common HTTP Methods:**
+
+1. **GET:** Retrieve one or more resources
+2. **POST:** Create a new resource
+3. **PUT:** Update an existing resource
+4. **DELETE:** Delete a resource
+
+**Example of a REST API:**
+
+Suppose we're building an API for managing books.
+
+* **Resources:** Books
+* **URIs:** `http://example.com/books/ {id}` or `http://example.com/books`
+* **HTTP Methods:",0.71,success,200,0.5,8
+Explain what a REST API is.,groq/llama-3.3-70b-versatile,"**What is a REST API?**
+========================
+
+A REST (Representational State of Resource) API, also known as a RESTful API, is an architectural style for designing networked applications. It is based on the idea of resources, which are identified by URIs (Uniform Resource Identifiers), and can be manipulated using a fixed set of operations.
+
+**Key Characteristics:**
+-------------------------
+
+* **Resource-based**: Everything in REST is a resource (e.g., users, products, orders).
+* **Client-Server Architecture**: The client and server are separate, with the client making requests to the server to access or modify resources.
+* **Stateless**: The server does not maintain any information about the client state.
+* **Cacheable**: Responses from the server can be cached by the client to reduce the number of requests.
+* **Uniform Interface**: A uniform interface is used to communicate between client and server, which includes HTTP methods (GET, POST, PUT, DELETE), URI, HTTP status codes, and standard HTTP headers.
+
+**HTTP Methods:**
+------------------
+
+* **GET**: Retrieve a resource
+* **POST**: Create a new resource
+* **PUT**: Update an existing resource
+* **DELETE**: Delete a resource
+
+**Benefits:**
+-------------
+
+* **Platform Independence**: REST APIs can be built on any platform, using any programming language.
+* **Scalability**: REST APIs are designed to handle a large number of requests and can be easily scaled.
+* **Easy",0.82,success,213,0.5,8
+Explain what a REST API is.,anthropic/claude-haiku-4-5-20251001,"# REST API Explained
+
+A **REST API** (Representational State Transfer Application Programming Interface) is a set of rules that allows different software applications to communicate with each other over the internet using standard HTTP methods.
+
+## Key Concepts
+
+### Core Principles
+- **Client-Server**: A client (like a web browser) requests data from a server
+- **Stateless**: Each request contains all information needed; the server doesn't store client context
+- **Resource-based**: Data is organized as ""resources"" identified by URLs
+
+### How It Works
+
+REST APIs use standard **HTTP methods** to perform actions:
+
+| Method | Purpose | Example |
+|--------|---------|---------|
+| **GET** | Retrieve data | `GET /api/users/123` |
+| **POST** | Create new data | `POST /api/users` |
+| **PUT** | Update data | `PUT /api/users/123` |
+| **DELETE** | Remove data | `DELETE /api/users/123` |
+
+## Simple Example
+
+```
+GET https://api.example.com/books/42
+```
+This request retrieves the book with ID 42. The server might respond with JSON:
+```json
+{
+  ""id"": 42,
+  ""title"": ""REST Guide"",
+  ""author"": ""Jane Doe""
+}
+```
+
+##",3.99,success,170,0.75,9
